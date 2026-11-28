@@ -15,6 +15,6 @@ in
   matrix-synapse-unwrapped = "1.135.2";
 })
 // {
-  neovim-thelegy = flakes.qed.packages.${system}.qed;
+  neovim-thelegy = flakes.qed.packages.${system}.default;
   inxi-full = final.inxi.override { withRecommends = true; };
 }
