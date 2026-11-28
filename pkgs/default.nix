@@ -1,6 +1,6 @@
 flakes: final: prev:
 let
-  inherit (final) system;
+  inherit (final.stdenv.hostPlatform) system;
   inherit (prev.lib) versionOlder getVersion mapAttrs;
   unstable = flakes.nixpkgs-unstable.legacyPackages.${system};
 
