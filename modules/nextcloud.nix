@@ -72,7 +72,7 @@ mkTrivialModule {
 
   services.nextcloud =
     let
-      package = pkgs.nextcloud33;
+      package = pkgs.nextcloud34;
     in
     {
       enable = true;
