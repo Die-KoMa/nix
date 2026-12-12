@@ -43,11 +43,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1779557267,
-        "narHash": "sha256-rY8X/jbanNjRyuECF5DKqeskCM+ZpOnwBryUHXUSJkM=",
+        "lastModified": 1797100254,
+        "narHash": "sha256-NWNnzUaofJKt+Ya4J/xq1zAkMfOprnPoxGlDF+n862o=",
         "owner": "Die-KoMa",
         "repo": "akplanning-nix",
-        "rev": "690e47f811e9967bedf7cf08e266ff8009343cce",
+        "rev": "1f6aa7163954d417bb35c748fbbcecf1974729b8",
         "type": "github"
       },
       "original": {
