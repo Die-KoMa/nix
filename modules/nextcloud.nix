@@ -56,11 +56,6 @@ mkTrivialModule {
     mariadb.enable = true;
   };
 
-  sops.secrets.nextcloud-admin-pass = {
-    mode = "0400";
-    owner = "nextcloud";
-  };
-
   sops.secrets.nextcloud-secrets = {
     mode = "0400";
     owner = "nextcloud";
@@ -87,8 +82,6 @@ mkTrivialModule {
       database.createLocally = true;
       config = {
         dbtype = "mysql";
-        adminpassFile = config.sops.secrets.nextcloud-admin-pass.path;
-        adminuser = "admin";
       };
       settings = {
         trusted_domains = extraDomainNames;
