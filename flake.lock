@@ -341,11 +341,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797102016,
-        "narHash": "sha256-cBZVmrqWAV6Q7A030z3sgIfWqgtsBRcoAhRXlSqUjBg=",
+        "lastModified": 1797102137,
+        "narHash": "sha256-XhHscXxwLEYWHwF5Tfp5X9OJWxKpnUWGTZckXPblS0A=",
         "owner": "Die-KoMa",
         "repo": "mediawiki",
-        "rev": "d36b3ab40d3d75b4f7737c5d45ded99d5aa21851",
+        "rev": "76db34f547a0a698160df912b1d242507971fbe0",
         "type": "github"
       },
       "original": {
