@@ -1,6 +1,7 @@
 {
   mkModule,
   config,
+  pkgs,
   lib,
   liftToNamespace,
   ...
@@ -96,7 +97,7 @@ mkModule {
       systemd.services.stalwart-mail = {
         reload =
           let
-            stalwart-cli = "${config.services.stalwart.package}/bin/stalwart-cli";
+            stalwart-cli = lib.getExe pkgs.stalwart-cli;
           in
           ''
             export URL=http://${managementURL}
